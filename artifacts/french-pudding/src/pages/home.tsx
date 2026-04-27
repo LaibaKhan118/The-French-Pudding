@@ -87,12 +87,12 @@ export default function Home() {
           />
         </motion.div>
 
-        <div className="relative z-20 flex flex-col items-center text-center px-6 max-w-3xl mx-auto mt-20">
+        <div className="relative z-20 flex flex-col items-center justify-center text-center px-6 max-w-3xl mx-auto gap-6 pb-24">
           <motion.div 
             initial={{ opacity: 0, scale: 0.9 }}
             animate={{ opacity: 1, scale: 1 }}
             transition={{ duration: 1, ease: "easeOut" }}
-            className="mb-6 flex items-center justify-center gap-4 text-primary"
+            className="flex items-center justify-center gap-4 text-primary"
           >
             <div className="h-[1px] w-12 bg-gradient-to-r from-transparent to-primary" />
             <span className="uppercase tracking-[0.3em] text-xs font-medium">Handcrafted in Karachi</span>
@@ -103,7 +103,7 @@ export default function Home() {
             initial={{ opacity: 0, y: 20 }}
             animate={{ opacity: 1, y: 0 }}
             transition={{ duration: 1, delay: 0.2, ease: "easeOut" }}
-            className="text-6xl md:text-8xl font-serif italic font-light tracking-tight text-white mb-6 leading-none"
+            className="text-6xl md:text-8xl font-serif italic font-light tracking-tight text-white leading-none"
           >
             The French <br />Pudding
           </motion.h1>
@@ -112,7 +112,7 @@ export default function Home() {
             initial={{ opacity: 0, y: 20 }}
             animate={{ opacity: 1, y: 0 }}
             transition={{ duration: 1, delay: 0.4, ease: "easeOut" }}
-            className="text-lg md:text-xl text-muted-foreground font-light mb-12 max-w-lg"
+            className="text-lg md:text-xl text-muted-foreground font-light max-w-lg"
           >
             Warm, intimate, deeply golden artisan caramel puddings. Freshly made to order for your special-occasion table.
           </motion.p>

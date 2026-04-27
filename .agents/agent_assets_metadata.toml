@@ -1,0 +1,32 @@
+uploads = []
+outputs = []
+
+[[generated]]
+id = "PGYYvbSc4qc_ZTRconDwc"
+uri = "file://artifacts/french-pudding/public/images/hero-caramel.png"
+type = "image"
+title = "Caramel pour over pudding"
+
+[[generated]]
+id = "ehvr-oiIQn_jBYAAbrjLw"
+uri = "file://artifacts/french-pudding/public/images/classic-caramel.png"
+type = "image"
+title = "Classic Caramel Pudding"
+
+[[generated]]
+id = "NJHHX_ST44k0ZPEZs3kFX"
+uri = "file://artifacts/french-pudding/public/images/jelly-crown.png"
+type = "image"
+title = "Jelly Crown Pudding"
+
+[[generated]]
+id = "a2fwWMZGjaynrLQbDVZtZ"
+uri = "file://artifacts/french-pudding/public/images/pudding-royale.png"
+type = "image"
+title = "Pudding Royale"
+
+[[generated]]
+id = "hfTgTEP4iY2_l1JFzuyQI"
+uri = "file://artifacts/french-pudding/public/images/artisan-hands.png"
+type = "image"
+title = "Artisan plating hands"

@@ -125,7 +125,7 @@ export default function Home() {
               href={generateWhatsAppLink()} 
               target="_blank" 
               rel="noopener noreferrer"
-              className="inline-flex items-center gap-2 bg-primary text-primary-foreground px-8 py-4 rounded-full text-sm font-medium tracking-wide uppercase transition-transform hover:scale-105 hover:bg-primary/90 shadow-lg shadow-primary/20 mb-[30px]"
+              className="inline-flex items-center gap-2 bg-primary text-primary-foreground px-8 py-4 rounded-full text-sm font-medium tracking-wide uppercase transition-transform hover:scale-105 hover:bg-primary/90 shadow-lg shadow-primary/20 mb-[22px]"
             >
               Order on WhatsApp <Phone className="w-4 h-4" />
             </a>

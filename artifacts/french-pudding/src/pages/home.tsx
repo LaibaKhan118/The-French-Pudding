@@ -69,7 +69,6 @@ const staggerContainer = {
 export default function Home() {
   const { scrollYProgress } = useScroll();
   const yHero = useTransform(scrollYProgress, [0, 1], ["0%", "30%"]);
-  const floatingOpacity = useTransform(scrollYProgress, [0, 0.05, 0.08], [0, 0, 1]);
 
   return (
     <div className="bg-background min-h-screen text-foreground overflow-x-hidden">
@@ -331,10 +330,12 @@ export default function Home() {
         <p className="text-xs text-muted-foreground/50 uppercase tracking-widest">Handcrafted to order. Never mass-produced.</p>
       </footer>
 
-      {/* Floating WhatsApp Button — hidden over the hero so it doesn't cover the scroll indicator */}
+      {/* Floating WhatsApp Button */}
       <motion.div 
-        style={{ opacity: floatingOpacity }}
-        className="fixed bottom-6 right-6 z-50 pointer-events-auto"
+        initial={{ scale: 0 }}
+        animate={{ scale: 1 }}
+        transition={{ delay: 2, type: "spring", stiffness: 200, damping: 20 }}
+        className="fixed bottom-6 right-6 z-50"
       >
         <a 
           href={generateWhatsAppLink()}

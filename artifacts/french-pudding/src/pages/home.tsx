@@ -72,7 +72,6 @@ export default function Home() {
 
   return (
     <div className="bg-background min-h-screen text-foreground overflow-x-hidden">
-      
       {/* Hero Section */}
       <section className="relative w-full h-[100dvh] flex flex-col items-center justify-center overflow-hidden">
         <motion.div 
@@ -126,7 +125,7 @@ export default function Home() {
               href={generateWhatsAppLink()} 
               target="_blank" 
               rel="noopener noreferrer"
-              className="inline-flex items-center gap-2 bg-primary text-primary-foreground px-8 py-4 rounded-full text-sm font-medium tracking-wide uppercase transition-transform hover:scale-105 hover:bg-primary/90 shadow-lg shadow-primary/20"
+              className="inline-flex items-center gap-2 bg-primary text-primary-foreground px-8 py-4 rounded-full text-sm font-medium tracking-wide uppercase transition-transform hover:scale-105 hover:bg-primary/90 shadow-lg shadow-primary/20 mb-[30px]"
             >
               Order on WhatsApp <Phone className="w-4 h-4" />
             </a>
@@ -143,7 +142,6 @@ export default function Home() {
           <div className="w-[1px] h-12 bg-gradient-to-b from-primary to-transparent" />
         </motion.div>
       </section>
-
       {/* Menu Section */}
       <section className="py-24 md:py-32 px-6 max-w-5xl mx-auto relative z-20 bg-background">
         <motion.div 
@@ -233,7 +231,6 @@ export default function Home() {
           ))}
         </motion.div>
       </section>
-
       {/* How to order & Info */}
       <section className="py-24 bg-card relative z-20">
         <div className="max-w-5xl mx-auto px-6 grid grid-cols-1 md:grid-cols-2 gap-16">
@@ -306,7 +303,6 @@ export default function Home() {
           </motion.div>
         </div>
       </section>
-
       {/* Artisan Image Break */}
       <section className="w-full h-[60vh] relative z-20">
         <img 
@@ -316,7 +312,6 @@ export default function Home() {
         />
         <div className="absolute inset-0 bg-background/40" />
       </section>
-
       {/* Footer */}
       <footer className="bg-background py-16 text-center relative z-20 border-t border-border px-6">
         <h2 className="text-4xl font-serif italic text-white mb-6">The French Pudding</h2>
@@ -329,7 +324,6 @@ export default function Home() {
         </div>
         <p className="text-xs text-muted-foreground/50 uppercase tracking-widest">Handcrafted to order. Never mass-produced.</p>
       </footer>
-
       {/* Floating WhatsApp Button */}
       <motion.div 
         initial={{ scale: 0 }}
@@ -347,7 +341,6 @@ export default function Home() {
           <Phone className="w-6 h-6 fill-current" />
         </a>
       </motion.div>
-
     </div>
   );
 }
